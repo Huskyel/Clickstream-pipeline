@@ -1,0 +1,5 @@
+services:
+  generator:
+    build: .
+    container_name: ecommerce_generator
+    restart: always
